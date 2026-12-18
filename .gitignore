@@ -1,0 +1,22 @@
+# Build output
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# Local data
+/data/
+*.snapshot
+*.snapshot.tmp
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Go tooling
+coverage.out
+cpu.prof
+mem.prof
