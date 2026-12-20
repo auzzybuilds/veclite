@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/auzzybuilds/veclite/internal/hnsw"
+	"github.com/verkstaddev/veclite/internal/hnsw"
 )
 
 const snapshotMagic = "VECLITE-SNAPSHOT-V1\n"

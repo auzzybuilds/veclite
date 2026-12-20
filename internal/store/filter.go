@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/auzzybuilds/veclite/internal/hnsw"
+	"github.com/verkstaddev/veclite/internal/hnsw"
 )
 
 // CompileFilter turns a JSON-style filter into a predicate. Supported syntax:

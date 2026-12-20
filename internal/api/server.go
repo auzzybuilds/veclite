@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/auzzybuilds/veclite/internal/hnsw"
-	"github.com/auzzybuilds/veclite/internal/store"
+	"github.com/verkstaddev/veclite/internal/hnsw"
+	"github.com/verkstaddev/veclite/internal/store"
 )
 
 const maxBodyBytes = 8 << 20 // 8 MiB

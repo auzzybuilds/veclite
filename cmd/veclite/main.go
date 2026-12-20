@@ -14,8 +14,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/auzzybuilds/veclite/internal/api"
-	"github.com/auzzybuilds/veclite/internal/store"
+	"github.com/verkstaddev/veclite/internal/api"
+	"github.com/verkstaddev/veclite/internal/store"
 )
 
 func main() {

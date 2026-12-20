@@ -80,12 +80,12 @@ Raw output (2026-12-18, same machine):
 ```text
 goos: linux
 goarch: amd64
-pkg: github.com/auzzybuilds/veclite/internal/hnsw
+pkg: github.com/verkstaddev/veclite/internal/hnsw
 cpu: AMD Ryzen 7 3800X 8-Core Processor
 BenchmarkSearch10kDim64-2   	   10000	    218705 ns/op	   20242 B/op	     424 allocs/op
 BenchmarkInsert2kDim32-2    	       6	 421417756 ns/op	92763244 B/op	 1225664 allocs/op
 PASS
-ok  	github.com/auzzybuilds/veclite/internal/hnsw	31.467s
+ok  	github.com/verkstaddev/veclite/internal/hnsw	31.467s
 ```
 
 `BenchmarkInsert2kDim32` builds a fresh 2,000-vector index once per iteration, so its ns/op is the whole build, not a single insert. `BenchmarkSearch10kDim64` measures one `Search(k=10, efSearch=64)` including result allocation.

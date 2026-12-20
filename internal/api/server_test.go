@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/auzzybuilds/veclite/internal/store"
+	"github.com/verkstaddev/veclite/internal/store"
 )
 
 func newTestServer(t *testing.T, withKey bool) (*httptest.Server, string) {

@@ -14,7 +14,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/auzzybuilds/veclite/internal/hnsw"
+	"github.com/verkstaddev/veclite/internal/hnsw"
 )
 
 type report struct {
